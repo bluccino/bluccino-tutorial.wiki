@@ -4,16 +4,16 @@
 
 # Contents
 
-* ### [Prologue](https://github.com/bluccino/tutorial/wiki/Bluccino-Wiki-%7C-Prologue)
+* ### [Prologue](https://github.com/bluccino/bluccino-tutorial/wiki/Bluccino-Wiki-%7C-Prologue)
 
-* ### [Bluccino Tutorials](https://github.com/bluccino/tutorial/wiki/Bluccino-Tutorials)
+* ### Bluccino Tutorials
 
-* ### [Bluccino User Manual](https://github.com/bluccino/tutorial/wiki/Bluccino-User-Manual)
+* ### Bluccino User Manual
 
-* ### [Bluccino Function Reference](https://github.com/bluccino/tutorial/wiki/Bluccino-Function-Reference)
+* ### Bluccino Function Reference
 
-* ### [Bluccino Modules](https://github.com/bluccino/tutorial/wiki/Bluccino-Modules)
+* ### Bluccino Modules
 
-* ### [Bluccino Architecture](https://github.com/bluccino/tutorial/wiki/Bluccino-Architecture)
+* ### Bluccino Architecture
 
-* ### [Unit Testing](https://github.com/bluccino/tutorial/wiki/Unit-Testing)
+* ### Unit Testing
