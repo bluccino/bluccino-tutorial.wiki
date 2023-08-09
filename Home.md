@@ -6,7 +6,7 @@
 
 * ### [Prologue](https://github.com/bluccino/bluccino-tutorial/wiki/Bluccino-Wiki-%7C-Prologue)
 
-* ### Bluccino Tutorials
+* ### [Bluccino Tutorials](https://github.com/bluccino/bluccino-tutorial/wiki/Bluccino-Tutorials)
 
 * ### Bluccino User Manual
 
