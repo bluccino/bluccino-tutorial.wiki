@@ -61,7 +61,7 @@
 ## 5) Bluccino Basis Training
 
 * 5.1 Hello Bluccino (Bluccino Logging)
-* 5.2 [Bluccino Messaging](https://github.com/bluccino/tutorial/wiki/Bluccino-Messaging)
+* 5.2 Bluccino Messaging
 * 5.3 A Very Simple Timer Module
 * 5.4 SOS
 
