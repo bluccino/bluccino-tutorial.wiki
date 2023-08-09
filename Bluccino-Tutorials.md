@@ -2,7 +2,7 @@
 
 ## 1) Bluccino Intro
 
-* 1.1 [Introduction to Bluccino](https://github.com/bluccino/bluccino-tutorial/wiki/1.1-Introduction-to-Bluccino)
+* [1.1 Introduction to Bluccino](https://github.com/bluccino/bluccino-tutorial/wiki/1.1-Introduction-to-Bluccino)
 * 1.2 Bluccino Messaging
 * 1.3 The Bluccino Approach
 * 1.4 Bluccino Workbench
